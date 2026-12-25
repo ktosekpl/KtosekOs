@@ -2,7 +2,7 @@ First Polish information then English
 
 Polski
 
-Tytuł: KtosekOs (v1.2) – Windows 11 26H2+ | Gaming & Privacy Optimized
+Tytuł: KtosekOs (v1.2) – Windows 11 26H2+ | Gaming & Privacy Optimized.
 
 Cześć wam! Udostępniam wam preset NTLite o nazwie KtosekOs (v1.2), bazujący na Windows 11 26H2 (x64, polski — działa przy czystej instalacji z ISO i przy wdrożeniu obrazu przez DISM).
 
